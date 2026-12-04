@@ -7,3 +7,4 @@ print(f"10 yildan keyin : {b}")
 #Qisqaroq va tiniq qilib boshlaymiz: bugun if/elif/else + list + while/for qatlamini 
 
 
+#
